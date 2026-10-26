@@ -1,3 +1,4 @@
+
 # Village Asset Mapping System
 
 The React app uses the separate Express API for public assets and statistics, manager sign-in, and protected asset changes. Configure the API base URL with `VITE_API_BASE_URL` in the root `.env` (default: `http://localhost:4000/api`). The browser sends credentials for the API's HttpOnly session cookie. Do not put database or server secrets in frontend environment variables.
@@ -37,3 +38,5 @@ npm test
 ```
 
 See [backend/README.md](backend/README.md) for endpoint details, auth setup, and sample API requests.
+# village_asset
+
