@@ -14,7 +14,7 @@ export default function About() {
         <ul className="mt-3 list-disc space-y-2 pl-5 text-base leading-relaxed text-muted">
           <li>Residents can look at the dashboard, asset list, and map without signing in.</li>
           <li>Local administrators can browse the same public pages.</li>
-          <li>Asset managers will later use Login to add or update records. That login is not connected yet.</li>
+          <li>Authorized asset managers sign in before adding, updating, or removing records.</li>
         </ul>
       </section>
 
@@ -31,9 +31,8 @@ export default function About() {
       <section className="card border-amber-200 bg-amber-50">
         <h2 className="text-xl font-bold text-ink">This is the first phase</h2>
         <p className="mt-3 text-base leading-relaxed text-muted">
-          The screens you see now are a frontend foundation. The lists, numbers, and map
-          markers are illustrative sample data. They are not stored in a database and they
-          are not official village records.
+          The example records and map coordinates are illustrative, not verified official village
+          records. Once Supabase mode is enabled, asset records are stored persistently there.
         </p>
       </section>
     </div>

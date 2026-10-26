@@ -4,7 +4,9 @@
   "private": true,
   "type": "module",
   "description": "Separate REST API for the Village Asset Mapping System",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
@@ -12,6 +14,8 @@
     "hash-password": "node scripts/hashPassword.js"
   },
   "dependencies": {
+    "@supabase/server": "^1.9.2",
+    "@supabase/supabase-js": "^2.118.0",
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "express-rate-limit": "^8.1.0",

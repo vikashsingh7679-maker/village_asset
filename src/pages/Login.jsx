@@ -23,7 +23,7 @@ export default function Login() {
     <section className="card space-y-4">
       {error && <p role="alert" className="rounded-xl bg-red-50 p-3 text-sm font-semibold text-red-800">{error}</p>}
       <form className="space-y-4" onSubmit={submit}>
-        <div><label className="field-label" htmlFor="manager-username">Username</label><input className="field" id="manager-username" autoComplete="username" required maxLength={160} value={username} onChange={(event) => setUsername(event.target.value)} /></div>
+        <div><label className="field-label" htmlFor="manager-username">Email address or username</label><input className="field" id="manager-username" autoComplete="username" required maxLength={160} value={username} onChange={(event) => setUsername(event.target.value)} /></div>
         <div><label className="field-label" htmlFor="manager-password">Password</label><input className="field" id="manager-password" type="password" autoComplete="current-password" required maxLength={256} value={password} onChange={(event) => setPassword(event.target.value)} /></div>
         <button className="btn btn-primary w-full" type="submit" disabled={submitting || authLoading}>{submitting ? "Signing in…" : "Sign in to manage assets"}</button>
       </form>
