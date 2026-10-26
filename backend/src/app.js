@@ -50,3 +50,9 @@ export function createApp({ config = loadConfig(), repository, sessions, supabas
   app.use(errorHandler);
   return app;
 }
+
+// Vercel's Express runtime discovers src/app.js as the application entry.
+// Keep createApp() available for the local server and tests, and provide the
+// default Express handler that Vercel expects at runtime.
+const vercelApp = createApp();
+export default vercelApp;
