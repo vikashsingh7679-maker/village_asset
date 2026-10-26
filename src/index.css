@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --color-village-50: #f4faf5;
+  --color-village-100: #e6f4ea;
+  --color-village-200: #c8e6d0;
+  --color-village-300: #9dd0ab;
+  --color-village-400: #5eae74;
+  --color-village-500: #2f8a4a;
+  --color-village-600: #1f7a3a;
+  --color-village-700: #166534;
+  --color-village-800: #14532d;
+  --color-village-900: #0f3d22;
+  --color-ink: #1a2e22;
+  --color-muted: #4b6354;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 bg-village-50 font-sans text-ink antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-village-700;
+  }
+}
+
+.leaflet-container {
+  z-index: 0;
+  font-family: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+}
+
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-5 text-base font-semibold transition-colors;
+}
+
+@utility btn-primary {
+  @apply bg-village-700 text-white hover:bg-village-800;
+}
+
+@utility btn-secondary {
+  @apply border-2 border-village-700 bg-white text-village-800 hover:bg-village-100;
+}
+
+@utility field-label {
+  @apply mb-1.5 block text-sm font-semibold text-ink;
+}
+
+@utility field {
+  @apply min-h-12 w-full rounded-xl border border-village-200 bg-white px-3.5 text-base text-ink;
+}
+
+@utility card {
+  @apply rounded-2xl border border-village-100 bg-white p-5 shadow-sm;
+}
